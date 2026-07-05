@@ -8,10 +8,10 @@
   },
   "devDependencies": {
     "@dfinity/agent": "0.6.0",
-    "mocha": "^8.1.1",
+    "mocha": "^11.7.6",
     "terser-webpack-plugin": "2.2.2",
-    "webpack": "4.41.3",
-    "webpack-cli": "3.3.10"
+    "webpack": "5.108.4",
+    "webpack-cli": "7.2.1"
   },
   "dependencies": {
     "config": "^3.3.1",
